@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shruwd",
+  "version": "1.0.0",
+  "description": "Get more customers from AI search. Shruwd is an AI search visibility tool: see where you stand in AI answers, why they leave you out and which page to change, then check whether the fix worked.",
+  "author": {
+    "name": "Shruwd",
+    "email": "info@shruwd.io",
+    "url": "https://shruwd.io"
+  },
+  "homepage": "https://shruwd.io/docs/api/mcp-server",
+  "repository": "https://github.com/ilpr/shruwd-plugin",
+  "license": "MIT",
+  "keywords": ["shruwd", "ai-search", "ai-visibility", "aeo", "geo", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "shruwd": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
